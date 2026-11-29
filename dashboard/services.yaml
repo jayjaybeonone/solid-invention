@@ -9,7 +9,19 @@
         description: Command dashboard (login required)
     - TV Launcher:
         href: http://198.23.150.34/tv/
-        description: Big-screen home base
+        description: Big-screen home base — LCARS TV OS
+    - TV TRON:
+        href: http://198.23.150.34/tv-tron/
+        description: TRON Light Cycle Grid skin — preview
+    - TV LCARS:
+        href: http://198.23.150.34/tv-lcars/
+        description: LCARS TV OS — preview path (same skin live at /tv/)
+    - Photo Portfolio:
+        href: http://198.23.150.34/photo-portfolio/
+        description: Jermene Hayes — photography portfolio
+    - God's Eye View:
+        href: http://198.23.150.34/gods-eye/
+        description: OSINT globe — live flights, ships, satellites (revived)
 
 - Boards:
     - Campaign Board:
@@ -56,6 +68,9 @@
     - JustIncredible Bartending School:
         href: http://198.23.150.34/justincredible/
         description: Added Nov 17 — one-week bartending course landing page, Chicago — curriculum, cohorts, pricing, waitlist
+    - JustIncredible — Poster:
+        href: http://198.23.150.34/justincredible-poster/
+        description: Poster page for JustIncredible Bartending School
     - PLAYGRID — Neon Arcade Prototype:
         href: http://198.23.150.34/playgrid-prototype/
         description: Added Nov 17 — clickable prototype of the Neon Arcade TV launcher, all 9 screens (design stage, Sva base)
@@ -86,12 +101,30 @@
     - Responsive Checker:
         href: http://198.23.150.34/responsive/
         description: Added Nov 19 — test any website on phone, tablet, and desktop viewports side by side; swap devices, rotate, custom sizes, shareable link
+    - Drink of the Day:
+        href: http://198.23.150.34/drink/
+        description: Added Nov 20 — one cocktail a day with photo, build, and recipe (TheCocktailDB), new pick at midnight Chicago time
+    - Bar Math:
+        href: http://198.23.150.34/bar-math/
+        description: Added Nov 20 — pour cost and menu pricing, tip split, and tip-out calculators; runs on the page, nothing saved
+    - ID Checker:
+        href: http://198.23.150.34/id-check/
+        description: Added Nov 20 — today's 21+ cutoff date big and clear, plus a birthdate checker with the Illinois vertical-ID note
+    - Raffle Wheel:
+        href: http://198.23.150.34/raffle/
+        description: Added Nov 20 — spin-the-wheel raffle and giveaway picker with confetti; names save on the device, remove-the-winner respin for multiple prizes
     - Crowd DJ — Song Requests:
         href: http://198.23.150.34/crowddj/
         description: Added Nov 19 — guests request songs and upvote the queue live at DJ Haze gigs; DJ booth view at /crowddj/dj.html (key on the server)
-    - FOR NEM Catering Co.:
-        href: http://198.23.150.34/for-nem/
+    - FOE NEM Catering Co.:
+        href: http://198.23.150.34/foe-nem/
         description: Added Nov 19 — Chicago catering company (rebranded from Maison Verde same day) — weddings, cookouts, corporate, repasts, bar service; packages $18–$38/person; source repo on GitHub, feature/catering-landing-page branch
+    - FOE NEM Catering Co. — Version 2:
+        href: http://198.23.150.34/foe-nem-v2/
+        description: Added Nov 19 — React + Tailwind rebuild of the FOE NEM page, deep purple / cream / tangerine scheme; same menu, packages and contact; v1 stays live at /foe-nem/
+    - Leslie — Corporate Massage Therapy:
+        href: http://198.23.150.34/leslie/
+        description: Added Nov 27 — modern corporate landing page for massage therapist Leslie — on-site chair & table massage programs for downtown offices, packages, FAQ, consultation booking form
     - Link-in-Bio:
         href: http://198.23.150.34/bio/
         description: One link — book me, call me, Instagram (linkyee, on forge2)
@@ -109,6 +142,12 @@
     - Gumroad Store:
         href: https://jayvortex14.gumroad.com
         description: QuoteCard Forge products
+    - Ironclad:
+        href: http://198.23.150.34/ironclad/
+        description: Ironclad — event-space management firm site, principal Jermene Hayes (rebuilt from the Burnham & Larkin build, Nov 28) — gated preview
+    - Ironclad — Mobile One-Pager:
+        href: http://198.23.150.34/ironclad-mobile/
+        description: Single-file mobile edition of the Ironclad site — gated preview
     - The Swarm Market:
         href: http://198.23.150.34/swarm/
         description: Bot marketplace
@@ -182,3 +221,59 @@
     - PairDrop:
         href: https://pairdrop.net/
         description: AirDrop for everything — phone to TV or PC, in the browser
+
+- HP Homelab — Home Network:
+    - The Face:
+        href: http://192.168.12.183:8091/
+        description: Fire HD 10 home console — alerts, Hue, HP stack, Crowd DJ, AI link (home network only)
+    - HP AI — Open WebUI:
+        href: http://192.168.12.183:3210/
+        description: Chat front-end for the local Ollama Llama 3.2 on the HP (home network only)
+    - Agent Canvas — OpenHands:
+        href: http://192.168.12.183:3006/
+        description: OpenHands agent canvas on the HP (home network only)
+    - n8n:
+        href: http://192.168.12.183:5678/
+        description: Workflow automation on the HP — Foe Test Hook, TV popups, Face events (home network only)
+    - Dockhand:
+        href: http://192.168.12.183:3005/
+        description: Docker control panel on the HP — every container in one screen (home network only)
+    - Home Assistant:
+        href: http://192.168.12.183:8123/
+        description: Home automation hub on the HP (home network only)
+    - Jellyfin:
+        href: http://192.168.12.183:8096/
+        description: Media server on the HP (home network only)
+    - Immich:
+        href: http://192.168.12.183:2283/
+        description: Photo library on the HP (home network only)
+    - Navidrome:
+        href: http://192.168.12.183:4533/
+        description: Music server on the HP (home network only)
+    - Wiki.js:
+        href: http://192.168.12.183:3009/
+        description: Personal wiki on the HP (home network only)
+    - Vaultwarden:
+        href: http://192.168.12.183:8082/
+        description: Password vault on the HP (home network only)
+    - Pi-hole Admin:
+        href: http://192.168.12.183:8080/admin
+        description: DNS filter admin on the HP (home network only)
+    - Portainer:
+        href: http://192.168.12.183:9000/
+        description: Docker admin on the HP (home network only)
+    - Coolify:
+        href: http://192.168.12.183:8001/
+        description: Self-host platform on the HP (home network only)
+    - Uptime Kuma:
+        href: http://192.168.12.183:3001/
+        description: Uptime monitors on the HP (home network only)
+    - Duplicati:
+        href: http://192.168.12.183:8200/
+        description: Backups on the HP (home network only)
+    - TSDProxy:
+        href: http://192.168.12.183:8085/
+        description: Per-container Tailscale hostnames dashboard on the HP (home network only)
+    - HP Homepage:
+        href: http://192.168.12.183:3000/
+        description: The HP's own gethomepage board (home network only)
