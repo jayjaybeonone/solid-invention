@@ -277,3 +277,6 @@
     - HP Homepage:
         href: http://192.168.12.183:3000/
         description: The HP's own gethomepage board (home network only)
+    - Linkwarden:
+        href: http://192.168.12.183:3007/
+        description: Bookmark vault on the HP — saves a screenshot + PDF of every page so dead links never lose the content (home network only)
