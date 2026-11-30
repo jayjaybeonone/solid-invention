@@ -148,6 +148,9 @@
     - Ironclad — Mobile One-Pager:
         href: http://198.23.150.34/ironclad-mobile/
         description: Single-file mobile edition of the Ironclad site — gated preview
+    - Zaria's AIO:
+        href: http://198.23.150.34/zarias/
+        description: Hairstylist all-in-one — dashboard, clients, bookings, services, payments (single-file app, Nov 30) — gated
     - The Swarm Market:
         href: http://198.23.150.34/swarm/
         description: Bot marketplace
