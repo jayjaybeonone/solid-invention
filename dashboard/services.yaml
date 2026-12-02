@@ -134,6 +134,12 @@
     - GitHub:
         href: https://github.com/jayjaybeonone
         description: All my repos and builds
+    - Jermene Hayes — Links:
+        href: https://jermenejhayes.party/
+        description: Public landing — links about me (Instagram, DJ Haze, campaign, catering, Ironclad, photo, school) + the test link (Dec 2)
+    - test — WORKS / SAMPLES:
+        href: https://jermenejhayes.party/test/
+        description: Public works samples — Zaria, catering, photo, event space, bartending school (Dec 2)
 
 - Business:
     - QuoteCard Forge:
@@ -151,6 +157,9 @@
     - Zaria's AIO:
         href: http://198.23.150.34/zarias/
         description: Hairstylist all-in-one — dashboard, clients, bookings, services, payments (single-file app, Nov 30) — gated
+    - Zaria Did It:
+        href: http://198.23.150.34/zaria-did-it/
+        description: Zaria's natural-hair studio landing page — black + gold, services + booking (Nov 30) — gated
     - The Swarm Market:
         href: http://198.23.150.34/swarm/
         description: Bot marketplace
