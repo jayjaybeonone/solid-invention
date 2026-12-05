@@ -163,6 +163,9 @@
     - Zaria Did It 2 — AIO App:
         href: https://jermenejhayes.party/zaria-did-it-2/
         description: The hairstylist AIO app (dashboard, clients, bookings) under the Zaria Did It name — public (Dec 2); same app as /zarias/, which stays gated
+    - BEO — Banquet Event Orders:
+        href: http://198.23.150.34/beo/
+        description: Venue & catering Banquet Event Orders — standalone app, no server needed (Dec 5) — gated
     - The Swarm Market:
         href: http://198.23.150.34/swarm/
         description: Bot marketplace
@@ -177,6 +180,9 @@
     - Shortcut Studio:
         href: http://198.23.150.34/shortcut-studio/
         description: iOS workflow simulator — build, run and export shortcut pipelines in the browser (single-file app, Dec 3) — gated
+    - Teo Lab:
+        href: http://198.23.150.34/teo-lab/
+        description: Teo Lab — dashboard, tasks, notes, games + bar tools, TV skins, ticketing, radio, BEO and more (single-file pages, Dec 5) — gated
 
 - Toolbox:
     - Photopea:
